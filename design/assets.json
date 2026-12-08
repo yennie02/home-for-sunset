@@ -1,0 +1,15 @@
+{
+  "baseURL": "https://cdn.phaser.games/projects/8cW7hdDcDcH/files/",
+  "spriteSize": 256,
+  "packs": {
+    "title": [],
+    "game": [
+      {"kind":"sprite","key":"dad","file":"fmxequgwge2g13j"},
+      {"kind":"sprite","key":"mom","file":"fmxequgzf9of61a"},
+      {"kind":"image","key":"background-room-1-the-living-room","url":"fmxera5w3q1o5un-webp.webp"},
+      {"kind":"image","key":"background-room-2-the-hallway","url":"fmxerc8ftrv9d83-webp.webp"},
+      {"kind":"image","key":"background-room-3-the-study","url":"fmxerdar8p38tbh-webp.webp"},
+      {"kind":"image","key":"background-room-4-the-loft","url":"fmxerdwkri81gfp-webp.webp"}
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "home-for-sunset",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Home for Sunset, a standalone Phaser 3 platform game",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
