@@ -60,8 +60,8 @@ export const ROOMS: RoomSpec[] = [
         ],
         keepsake: {
             x: 705, y: 345,
-            mom: { key: 'shrimp-crackers', label: 'Favorite Shrimp Crackers', memory: 'We shared these after school, crumbs and all.' },
-            dad: { key: 'game-cartridge', label: 'Video Game Cartridge', memory: 'We played until the sky turned orange.' },
+            mom: { key: 'mom-shrimp-crackers', label: 'Favorite Shrimp Crackers', memory: 'We shared these after school, crumbs and all.' },
+            dad: { key: 'dad-open-gaming', label: 'Open Gaming Laptop', memory: 'We played until the sky turned orange.' },
         },
     },
     {
@@ -78,8 +78,8 @@ export const ROOMS: RoomSpec[] = [
         ],
         keepsake: {
             x: 900, y: 265,
-            mom: { key: 'clover', label: 'Van Cleef Clover', memory: 'You said it would bring me luck.' },
-            dad: { key: 'headphones', label: 'HiFiMan Headphones', memory: 'Our favorite songs sound better together.' },
+            mom: { key: 'mom-van-cleef', label: 'Van Cleef Clover', memory: 'You said it would bring me luck.' },
+            dad: { key: 'dad-hifiman', label: 'HiFiMan Susvara Headphones', memory: 'Our favorite songs sound better together.' },
         },
     },
     {
@@ -96,8 +96,8 @@ export const ROOMS: RoomSpec[] = [
         ],
         keepsake: {
             x: 770, y: 330,
-            mom: { key: 'jacket', label: 'MaxMara Jacket', memory: 'I wore it the night we brought you home.' },
-            dad: { key: 'speakers', label: 'Speakers', memory: 'We danced in the living room before bedtime.' },
+            mom: { key: 'tabletop-korean', label: 'Korean Tabletop Grill', memory: 'We cooked together and stayed at the table late.' },
+            dad: { key: 'dad-stacked-retro', label: 'Stacked Retro Speakers', memory: 'We danced in the living room before bedtime.' },
         },
     },
     {
@@ -115,8 +115,8 @@ export const ROOMS: RoomSpec[] = [
         ],
         keepsake: {
             x: 1000, y: 380,
-            mom: { key: 'lightstick', label: 'BIGBANG Lightstick', memory: 'We sang every chorus on the drive home.' },
-            dad: { key: 'vinyl', label: 'Vinyl Record', memory: 'This song played the night I met your mom.' },
+            mom: { key: 'tv', label: 'TV', memory: 'We watched our favorite shows until sunset.' },
+            dad: { key: 'dad-floorstanding', label: 'Vintage Floorstanding Speaker', memory: 'This song played the night I met your mom.' },
         },
     },
 ];

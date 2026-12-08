@@ -43,7 +43,7 @@ export class PlayScene extends Phaser.Scene {
     private padJumpWasDown = false;
     private padPauseWasDown = false;
     private pendingKeepsake = false;
-    private keepSprite?: Phaser.GameObjects.Star;
+    private keepSprite?: Phaser.GameObjects.Image;
     private keepLabel?: Phaser.GameObjects.Text;
     private memoryPanel?: Phaser.GameObjects.Rectangle;
     private memoryText?: Phaser.GameObjects.Text;
@@ -332,9 +332,12 @@ export class PlayScene extends Phaser.Scene {
         if (!spec) return;
         const reward = spec[run.parent];
         if (run.keepsakes.includes(reward.key)) return;
-        this.keepSprite = this.add.star(spec.x, spec.y, 4, 12, 24, 0xf6d58e).setStrokeStyle(3, 0xfff8ee).setDepth(10);
-        this.keepSprite.setAngle(45);
-        this.tweens.add({ targets: this.keepSprite, angle: 405, duration: 4_000, repeat: -1 });
+        this.keepSprite = this.add.image(spec.x, spec.y, reward.key).setDepth(10);
+        const source = this.keepSprite.texture.getSourceImage() as HTMLImageElement;
+        const maxSide = 64;
+        const scale = Math.min(maxSide / source.width, maxSide / source.height);
+        this.keepSprite.setScale(scale);
+        this.tweens.add({ targets: this.keepSprite, y: spec.y - 8, duration: 900, yoyo: true, repeat: -1, ease: 'Sine.InOut' });
         this.keepLabel = this.add.text(spec.x, spec.y + 38, reward.label, this.hudStyle(15)).setOrigin(0.5).setDepth(10);
         this.physics.add.existing(this.keepSprite, false);
         const body = this.keepSprite.body as Phaser.Physics.Arcade.Body;

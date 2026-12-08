@@ -23,6 +23,14 @@ export class TitleScene extends Phaser.Scene {
         this.load.image('background-hallway', ASSETS.hallway);
         this.load.image('background-bedroom', ASSETS.bedroom);
         this.load.image('background-loft', ASSETS.loft);
+        this.load.image('tabletop-korean', ASSETS.tabletopKorean);
+        this.load.image('tv', ASSETS.tv);
+        this.load.image('dad-open-gaming', ASSETS.dadOpenGaming);
+        this.load.image('dad-hifiman', ASSETS.dadHifiman);
+        this.load.image('dad-stacked-retro', ASSETS.dadStackedRetro);
+        this.load.image('dad-floorstanding', ASSETS.dadFloorstanding);
+        this.load.image('mom-shrimp-crackers', ASSETS.momShrimpCrackers);
+        this.load.image('mom-van-cleef', ASSETS.momVanCleef);
     }
 
     create(): void {
